@@ -139,7 +139,7 @@ Bei Bedarf können Sie optional die Prüfung auf Softwareupdates deaktivieren. W
 [[add-an-additional-autosupport-destination]]
 == Fügen Sie ein weiteres AutoSupport Ziel hinzu
 
-Wenn Sie AutoSupport aktivieren, werden Health- und Statuspakete an den technischen Support gesendet. Sie können ein zusätzliches Ziel für alle AutoSupport-Pakete angeben.
+Wenn Sie AutoSupport aktivieren, werden Systemstatus- und Statuspakete an den technischen Support gesendet. Sie können ein zusätzliches Ziel für alle AutoSupport Pakete angeben.
 
 Informationen zur Überprüfung oder Änderung des zum Senden von AutoSupport-Paketen verwendeten Protokolls finden Sie in den Anweisungen unter <<configure-autosupport,AutoSupport konfigurieren>>.
 
