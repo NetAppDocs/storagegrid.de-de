@@ -257,7 +257,7 @@ Alternativ können Sie eine einzelne Richtlinie auf der Seite *ILM* > *Richtlini
 --
 .Aktivieren Sie mehrere Richtlinien
 --
-Um mehrere Richtlinien zu aktivieren, müssen Sie Richtlinien-Tags erstellen und jedem Tag eine Richtlinie zuweisen.  Sie können maximal 10 Richtlinien-Tags für Ihr Raster erstellen.
+Um mehrere Richtlinien zu aktivieren, müssen Sie Richtlinien-Tags erstellen und jedem Tag eine Richtlinie zuweisen. Es können maximal 40 Richtlinien-Tags für Ihr Grid erstellt werden.
 
 
 TIP: Wenn mehrere Richtlinien-Tags verwendet werden und Mandanten Richtlinien-Tags häufig Buckets neu zuweisen, kann dies die Grid-Leistung beeinträchtigen.  Wenn Sie nicht vertrauenswürdige Mandanten haben, sollten Sie in Erwägung ziehen, nur das Standardrichtlinien-Tag zu verwenden.

@@ -63,7 +63,7 @@ Sie können beispielsweise drei Tags mit den Namen Gold, Silber und Bronze haben
 
 
 
-NOTE: Du kannstlink:../ilm/creating-ilm-policy.html#activate-ilm-policy["Erstellen Sie maximal 10 Richtlinien-Tags"] für Ihr Raster.
+NOTE: Sie können link:../ilm/creating-ilm-policy.html#activate-ilm-policy["Es können maximal 40 Policy-Tags erstellt werden."] für Ihr Grid verwenden.
 
 Standard-ILM-Richtlinien-Tag:: Bei der Installation von StorageGRID wird automatisch ein Standard-ILM-Richtlinien-Tag erstellt. Jedes Raster muss über eine aktive Richtlinie verfügen, die dem Standard-Tag zugewiesen ist. Die Standardrichtlinie gilt für alle S3-Buckets ohne Tag.
 
