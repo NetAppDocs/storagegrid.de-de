@@ -449,9 +449,13 @@ Die Passphrase zum Entschlüsseln des privaten Clientschlüssels.  Wenn der priv
 ** Eine Erfolgsmeldung wird angezeigt, wenn der Endpunkt mit den angegebenen Anmeldeinformationen erreicht werden kann. Die Verbindung zum Endpunkt wird von einem Node an jedem Standort validiert.
 ** Wenn die Endpoint-Validierung fehlschlägt, wird eine Fehlermeldung angezeigt. Wenn Sie den Endpunkt ändern müssen, um den Fehler zu beheben, wählen Sie *Zurück zu Endpunktdetails* und aktualisieren Sie die Informationen. Wählen Sie anschließend *Test und Endpunkt erstellen* aus.
 +
+[NOTE]
+====
+*** Die Erstellung von Endpunkten schlägt fehl, wenn Plattformdienste für Ihr Mandantenkonto nicht aktiviert sind. Wenden Sie sich an den StorageGRID-Administrator.
+*** Nachdem ein Webhook-Endpunkt gespeichert wurde, sendet StorageGRID die folgende Testnachricht, um zu überprüfen, ob der Endpunkt erreichbar ist: `{"testMessage":"StorageGRID Test Message"}`. Diese Testnachrichten können ignoriert werden.
 
-NOTE: Die Erstellung von Endpunkten schlägt fehl, wenn Plattformdienste für Ihr Mandantenkonto nicht aktiviert sind. Wenden Sie sich an den StorageGRID-Administrator.
 
+====
 
 
 

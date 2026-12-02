@@ -56,3 +56,6 @@ NOTE: Der private Client-Schlüssel muss im OpenSSL-verschlüsselten Format oder
 
 
 
+
+
+NOTE: Nachdem ein Webhook-Endpunkt gespeichert wurde, sendet StorageGRID die folgende Testnachricht, um zu überprüfen, ob der Endpunkt erreichbar ist: `{"testMessage":"StorageGRID Test Message"}`. Diese Testnachrichten können ignoriert werden.

@@ -53,7 +53,7 @@ Durch die Auswahl von *Testverbindung* überprüft StorageGRID, ob der Endpunkt 
 
 Sie können die Meldung *Letzter Fehler* auf der Seite Details zum Endpunkt verwenden, um zu ermitteln, was den Fehler verursacht. Bei einigen Fehlern müssen Sie möglicherweise den Endpunkt bearbeiten, um das Problem zu lösen. Beispielsweise kann ein CloudMirroring-Fehler auftreten, wenn StorageGRID nicht auf den Ziel-S3-Bucket zugreifen kann, da er nicht über die richtigen Zugriffsberechtigungen verfügt oder der Zugriffsschlüssel abgelaufen ist. Die Meldung lautet: „Entweder müssen die Endpunktanmeldeinformationen aktualisiert werden, oder der Zielzugriff muss aktualisiert werden.“ die Details lauten „AccessDenied“ oder „InvalidAccessKeyId“.
 
-Wenn Sie den Endpunkt bearbeiten müssen, um einen Fehler zu beheben, wird durch Auswahl von *Änderungen testen und speichern* der aktualisierte Endpunkt von StorageGRID überprüft und bestätigt, dass er mit den aktuellen Anmeldeinformationen erreicht werden kann. Die Verbindung zum Endpunkt wird von einem Node an jedem Standort validiert.
+Wenn der Endpunkt zur Behebung eines Fehlers bearbeitet werden muss, bewirkt die Auswahl von *Test and save changes*, dass StorageGRID den aktualisierten Endpunkt validiert und bestätigt, dass er mit den aktuellen Anmeldedaten erreichbar ist. Die Verbindung zum Endpunkt validiert StorageGRID von einem Knoten an jedem Standort aus. Zusätzlich sendet StorageGRID nach dem Speichern des Webhook-Endpunkts die folgende Testnachricht, um zu überprüfen, dass der Endpunkt erreichbar ist: `{"testMessage":"StorageGRID Test Message"}`. Diese Testnachrichten lassen sich ignorieren.
 
 .Schritte
 . Wählen Sie den Endpunkt aus.

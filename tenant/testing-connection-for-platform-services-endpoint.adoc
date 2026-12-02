@@ -37,3 +37,6 @@ Die Seite mit den Details des Endpunkts wird angezeigt.
 
 
 
+
+
+NOTE: Nachdem ein Webhook-Endpunkt gespeichert wurde, sendet StorageGRID die folgende Testnachricht, um zu überprüfen, ob der Endpunkt erreichbar ist: `{"testMessage":"StorageGRID Test Message"}`. Diese Testnachrichten können ignoriert werden.
